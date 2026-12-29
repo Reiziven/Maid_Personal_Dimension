@@ -1,0 +1,9 @@
+{
+  "type": "touhoulittlemaidpersonaldimension:ocean_shrine",
+  "biomes": "#touhoulittlemaidpersonaldimension:has_structure/ocean_shrine",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "min_water_depth": 10,
+  "terrain_clearance": 24
+}

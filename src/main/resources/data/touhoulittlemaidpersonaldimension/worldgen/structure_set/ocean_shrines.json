@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "touhoulittlemaidpersonaldimension:ocean_shrine",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 48,
+    "separation": 24,
+    "salt": 1948273651,
+    "spread_type": "linear"
+  }
+}
